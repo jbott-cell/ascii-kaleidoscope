@@ -6,7 +6,7 @@ Controls:
   +/-               →  zoom in/out
   s                 →  cycle through symbol sets
   a                 →  toggle animation
-  q / Ctrl-C        →  quit
+  q / Q / Ctrl-C    →  quit
 """
 
 import sys
@@ -46,7 +46,7 @@ def term_size():
 
 # ── core maths ───────────────────────────────────────────────────────────────
 def word_to_values(word):
-    """Map each character to a float 0–1 based on position in the word."""
+    """Map each character to a float 0–1 based on its ASCII value."""
     if not word:
         return [0.5]
     return [ord(c) / 127.0 for c in word]
